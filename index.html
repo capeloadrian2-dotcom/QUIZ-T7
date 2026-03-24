@@ -1,0 +1,221 @@
+<div id="q7wrap" style="font-family: Arial, sans-serif; background-color: #0d1b2a; border-radius: 12px; padding: 40px 44px 48px; max-width: 860px; margin: 0 auto; color: #e8e8e8;">
+
+  <!-- Header -->
+  <div style="display:flex; align-items:center; gap:12px; margin-bottom:20px;">
+    <div style="background-color:#b03a2e; border-radius:8px; padding:8px 16px;">
+      <span style="font-size:12px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#ffffff;">Unidad 7</span>
+    </div>
+    <span style="font-size:11px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#4a6680;">Quiz de Autoaprendizaje · Tarjetas de Emergencia</span>
+  </div>
+
+  <h2 style="font-family: Georgia, serif; font-size:32px; font-weight:700; color:#f0f0f0; margin:0 0 8px 0; line-height:1.2;">Situaciones de <em style="color:#e88c30; font-style:italic;">Emergencia en Carretera</em></h2>
+  <p style="font-size:14px; color:#7a9ab5; margin:0 0 8px 0;">6 escenarios · Elige la respuesta correcta · Aprende el protocolo de actuación</p>
+  <div style="background-color:#1f0a08; border:1px solid #6e1f1a; border-radius:8px; padding:12px 16px; margin-bottom:28px;">
+    <p style="font-size:13px; color:#e07a70; margin:0;">🚨 <strong style="color:#f0a0a0;">Modo Emergencia:</strong> Cada escenario simula una situación real. Lee con atención y selecciona el protocolo correcto de actuación.</p>
+  </div>
+
+  <!-- Marcador -->
+  <table style="width:100%; border-collapse:collapse; background-color:#111f30; border:1px solid #1e3452; border-radius:10px; overflow:hidden; margin-bottom:28px;">
+    <tr>
+      <td style="padding:14px 20px; text-align:center; border-right:1px solid #1e3452;">
+        <span id="q7ctr" style="display:block; font-size:26px; font-weight:700; color:#27ae60; line-height:1;">0</span>
+        <span style="font-size:10px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#3a6640;">Correctas</span>
+      </td>
+      <td style="padding:14px 20px; text-align:center; border-right:1px solid #1e3452;">
+        <span id="q7etr" style="display:block; font-size:26px; font-weight:700; color:#c0392b; line-height:1;">0</span>
+        <span style="font-size:10px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#6b2020;">Incorrectas</span>
+      </td>
+      <td style="padding:14px 20px; text-align:center;">
+        <span id="q7ptr" style="display:block; font-size:26px; font-weight:700; color:#e88c30; line-height:1;">0/6</span>
+        <span style="font-size:10px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#5a7a9a;">Progreso</span>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Progress bar -->
+  <div style="background-color:#111f30; border-radius:50px; height:6px; margin-bottom:32px; overflow:hidden;">
+    <div id="q7progress" style="background-color:#b03a2e; height:6px; width:0%; border-radius:50px; transition:width 0.4s ease;"></div>
+  </div>
+
+  <!-- ===== PREGUNTA 1: Falla de frenos ===== -->
+  <div style="margin-bottom:22px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
+        <div style="background-color:#b03a2e; border-radius:6px; padding:4px 10px; font-size:10px; font-weight:700; color:#fff; letter-spacing:0.1em; text-transform:uppercase;">🚨 Emergencia 1</div>
+        <span style="font-size:10px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#5a7a9a;">Falla de frenos en descenso</span>
+      </div>
+      <p style="font-size:15px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.65; background-color:#0a1520; border-left:3px solid #e88c30; padding:12px 16px; border-radius:0 8px 8px 0;">⚠️ Vas bajando una pendiente pronunciada y el pedal de frenos cae hasta el fondo sin resistencia. ¿Cuál es el <strong style="color:#e88c30;">PRIMER</strong> paso correcto?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q7check(1,'B','A')" id="q7p1A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Pisar el embrague inmediatamente para frenar con el motor</button>
+        <button onclick="q7check(1,'B','B')" id="q7p1B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Mantener la calma, NO pisar el embrague y bajar marchas progresivamente usando el freno motor</button>
+        <button onclick="q7check(1,'B','C')" id="q7p1C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Apagar el motor de inmediato para detener el vehículo</button>
+        <button onclick="q7check(1,'B','D')" id="q7p1D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Activar inmediatamente el freno de mano a fondo</button>
+      </div>
+      <div id="q7fb1" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q7fb1t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PREGUNTA 2: Reventón de neumático ===== -->
+  <div style="margin-bottom:22px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
+        <div style="background-color:#b03a2e; border-radius:6px; padding:4px 10px; font-size:10px; font-weight:700; color:#fff; letter-spacing:0.1em; text-transform:uppercase;">🚨 Emergencia 2</div>
+        <span style="font-size:10px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#5a7a9a;">Reventón de neumático delantero</span>
+      </div>
+      <p style="font-size:15px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.65; background-color:#0a1520; border-left:3px solid #e88c30; padding:12px 16px; border-radius:0 8px 8px 0;">⚠️ A 90 km/h revientan la llanta delantera derecha. El volante jala con fuerza hacia ese lado. ¿Cuál es la secuencia correcta de acciones?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q7check(2,'C','A')" id="q7p2A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Frenar fuerte de inmediato y girar el volante al lado contrario del jalón</button>
+        <button onclick="q7check(2,'C','B')" id="q7p2B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Soltar el volante y dejar que el vehículo se detenga solo por inercia</button>
+        <button onclick="q7check(2,'C','C')" id="q7p2C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Sujetar firmemente el volante, NO frenar bruscamente, levantar el acelerador progresivamente y frenar suave hacia la derecha</button>
+        <button onclick="q7check(2,'C','D')" id="q7p2D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Activar el freno de mano y encender las luces de emergencia antes de hacer cualquier otra maniobra</button>
+      </div>
+      <div id="q7fb2" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q7fb2t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PREGUNTA 3: Incendio ===== -->
+  <div style="margin-bottom:22px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
+        <div style="background-color:#b03a2e; border-radius:6px; padding:4px 10px; font-size:10px; font-weight:700; color:#fff; letter-spacing:0.1em; text-transform:uppercase;">🚨 Emergencia 3</div>
+        <span style="font-size:10px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#5a7a9a;">Incendio del vehículo</span>
+      </div>
+      <p style="font-size:15px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.65; background-color:#0a1520; border-left:3px solid #e88c30; padding:12px 16px; border-radius:0 8px 8px 0;">⚠️ Notas olor a quemado y humo desde el compartimento del motor. ¿Qué acción está <strong style="color:#e74c3c;">ABSOLUTAMENTE PROHIBIDA</strong> ante un incendio que involucra el tanque de combustible?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q7check(3,'D','A')" id="q7p3A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Detener el vehículo en lugar seguro alejado de otros vehículos</button>
+        <button onclick="q7check(3,'D','B')" id="q7p3B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Llamar al 911 de inmediato</button>
+        <button onclick="q7check(3,'D','C')" id="q7p3C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Evacuar al personal a un mínimo de 50 metros del vehículo</button>
+        <button onclick="q7check(3,'D','D')" id="q7p3D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Intentar extinguir el fuego con el extintor aunque el tanque esté involucrado</button>
+      </div>
+      <div id="q7fb3" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q7fb3t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PREGUNTA 4: Parada de emergencia ===== -->
+  <div style="margin-bottom:22px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
+        <div style="background-color:#b03a2e; border-radius:6px; padding:4px 10px; font-size:10px; font-weight:700; color:#fff; letter-spacing:0.1em; text-transform:uppercase;">🚨 Emergencia 4</div>
+        <span style="font-size:10px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#5a7a9a;">Parada de emergencia en carretera</span>
+      </div>
+      <p style="font-size:15px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.65; background-color:#0a1520; border-left:3px solid #e88c30; padding:12px 16px; border-radius:0 8px 8px 0;">⚠️ Debes detener el vehículo de emergencia en carretera. ¿A qué distancia mínima debes colocar una señal de advertencia <strong style="color:#e88c30;">detrás</strong> del vehículo?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q7check(4,'C','A')" id="q7p4A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) 10 metros detrás del vehículo es suficiente</button>
+        <button onclick="q7check(4,'C','B')" id="q7p4B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) 50 metros detrás del vehículo</button>
+        <button onclick="q7check(4,'C','C')" id="q7p4C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Una señal a 10 m y otra señal adicional a 100 m detrás del vehículo</button>
+        <button onclick="q7check(4,'C','D')" id="q7p4D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Las luces de emergencia reemplazan la necesidad de señales físicas</button>
+      </div>
+      <div id="q7fb4" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q7fb4t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PREGUNTA 5: Primeros auxilios ===== -->
+  <div style="margin-bottom:22px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
+        <div style="background-color:#b03a2e; border-radius:6px; padding:4px 10px; font-size:10px; font-weight:700; color:#fff; letter-spacing:0.1em; text-transform:uppercase;">🚨 Emergencia 5</div>
+        <span style="font-size:10px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#5a7a9a;">Primeros auxilios en accidente vial</span>
+      </div>
+      <p style="font-size:15px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.65; background-color:#0a1520; border-left:3px solid #e88c30; padding:12px 16px; border-radius:0 8px 8px 0;">⚠️ Llegas al lugar de un accidente. Hay una víctima inconsciente dentro del automóvil volcado. No hay riesgo de incendio visible. ¿Cuál es la acción correcta de la <strong style="color:#e88c30;">cadena de supervivencia</strong>?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q7check(5,'A','A')" id="q7p5A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Proteger la escena, llamar al 911, NO mover a la víctima (posible lesión en columna) y mantenerla tranquila hasta que llegue socorro</button>
+        <button onclick="q7check(5,'A','B')" id="q7p5B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Sacar a la víctima del vehículo de inmediato para revisarla mejor</button>
+        <button onclick="q7check(5,'A','C')" id="q7p5C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Continuar el viaje y reportar el accidente al llegar al destino</button>
+        <button onclick="q7check(5,'A','D')" id="q7p5D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Aplicar todos los conocimientos de primeros auxilios aunque no esté capacitado</button>
+      </div>
+      <div id="q7fb5" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q7fb5t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PREGUNTA 6: Acelerador atascado ===== -->
+  <div style="margin-bottom:32px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
+        <div style="background-color:#b03a2e; border-radius:6px; padding:4px 10px; font-size:10px; font-weight:700; color:#fff; letter-spacing:0.1em; text-transform:uppercase;">🚨 Emergencia 6</div>
+        <span style="font-size:10px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#5a7a9a;">Acelerador atascado</span>
+      </div>
+      <p style="font-size:15px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.65; background-color:#0a1520; border-left:3px solid #e88c30; padding:12px 16px; border-radius:0 8px 8px 0;">⚠️ El pedal del acelerador no responde al levantarlo. El vehículo sigue acelerando. Si no logras liberar el pedal, ¿cuál es el siguiente paso correcto?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q7check(6,'B','A')" id="q7p6A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Apagar el motor girando la llave mientras se circula a alta velocidad</button>
+        <button onclick="q7check(6,'B','B')" id="q7p6B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Desembragar para cortar la tracción al motor y usar el freno de servicio con firmeza</button>
+        <button onclick="q7check(6,'B','C')" id="q7p6C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Soltar el volante y activar el freno de mano a fondo de inmediato</button>
+        <button onclick="q7check(6,'B','D')" id="q7p6D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Subir una marcha para reducir las revoluciones del motor</button>
+      </div>
+      <div id="q7fb6" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q7fb6t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resultado final -->
+  <div id="q7result" style="display:none; background-color:#111f30; border:2px solid #b03a2e; border-radius:12px; padding:28px; text-align:center;">
+    <p style="font-size:14px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#e05a4a; margin:0 0 8px 0;">Resultado Final</p>
+    <p id="q7score" style="font-family:Georgia,serif; font-size:40px; font-weight:700; color:#f0f0f0; margin:0 0 8px 0;"></p>
+    <p id="q7msg" style="font-size:15px; color:#8fafc8; margin:0 0 20px 0;"></p>
+    <button onclick="q7reset()" style="background-color:#b03a2e; border:none; border-radius:8px; padding:12px 32px; color:#ffffff; font-size:14px; font-weight:700; cursor:pointer;">↺ Intentar de nuevo</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var q7data={
+    1:{correct:'B',msgs:{right:'✅ ¡Correcto! Ante falla de frenos: <strong style="color:#f0f0f0;">mantener la calma y NO pisar el embrague</strong>. Bajar marchas progresivamente activa el freno motor. Luego intentar bombear el freno, activar el freno de emergencia con suavidad y buscar carril de escape o zona plana.',wrong:'❌ Incorrecto. Pisar el embrague o apagar el motor de golpe elimina el freno motor — la única retención disponible. El protocolo correcto es mantener la calma y bajar marchas progresivamente.'}},
+    2:{correct:'C',msgs:{right:'✅ ¡Correcto! Ante reventón: <strong style="color:#f0f0f0;">sujetar el volante firmemente con dos manos, NO frenar bruscamente</strong> (agrava la pérdida de control), levantar el acelerador progresivamente, mantener recto el vehículo y frenar suave hacia la derecha.',wrong:'❌ Incorrecto. Frenar bruscamente ante un reventón delantero puede causar el vuelco. La clave es NO frenar fuerte y mantener el volante firme resistiendo el jalón.'}},
+    3:{correct:'D',msgs:{right:'✅ ¡Correcto! Está <strong style="color:#f0f0f0;">absolutamente prohibido intentar extinguir incendios que involucren el tanque de combustible</strong>. El riesgo de explosión es mortal. Las acciones correctas son: detener en zona segura, apagar el motor, evacuar a 50 m y llamar al 911.',wrong:'❌ Incorrecto. Las opciones A, B y C son acciones CORRECTAS. La prohibición absoluta es intentar extinguir incendios grandes o que involucren el tanque de combustible.'}},
+    4:{correct:'C',msgs:{right:'✅ ¡Correcto! El protocolo requiere <strong style="color:#f0f0f0;">dos señales</strong>: una a 10 metros y otra a 100 metros detrás del vehículo. Las luces de emergencia son complementarias, no reemplazan las señales físicas.',wrong:'❌ Incorrecto. La normativa exige colocar una señal a 10 metros Y otra a 100 metros detrás. Las luces de emergencia nunca reemplazan los triángulos o señales físicas.'}},
+    5:{correct:'A',msgs:{right:'✅ ¡Correcto! La cadena de supervivencia es <strong style="color:#f0f0f0;">Proteger → Alertar → Socorrer</strong>. Sin riesgo inminente (fuego, hundimiento), NO se debe mover a la víctima por posible lesión en columna. La mejor ayuda sin capacitación: proteger la escena, llamar al 911 y tranquilizar al herido.',wrong:'❌ Incorrecto. Mover a la víctima sin saber el estado de su columna puede causar parálisis permanente. El protocolo es: proteger la escena, llamar al 911 y NO mover al herido salvo peligro inminente.'}},
+    6:{correct:'B',msgs:{right:'✅ ¡Correcto! Si no se puede liberar el pedal, <strong style="color:#f0f0f0;">desembragar corta la tracción al motor</strong> sin apagarlo abruptamente. Luego usar el freno de servicio con firmeza y buscar zona segura para detener el vehículo.',warn:'❌ Incorrecto. Apagar el motor a alta velocidad elimina la dirección asistida y los frenos, aumentando el peligro. La acción correcta es desembragar para cortar la tracción y frenar con el freno de servicio.'}}
+  };
+  var q7sc=0,q7er=0,q7ans={};
+  window.q7check=function(q,correct,chosen){
+    if(q7ans[q]) return;
+    q7ans[q]=chosen;
+    var d=q7data[q], ok=(chosen===correct);
+    if(ok) q7sc++; else q7er++;
+    document.getElementById('q7ctr').textContent=q7sc;
+    document.getElementById('q7etr').textContent=q7er;
+    document.getElementById('q7ptr').textContent=Object.keys(q7ans).length+'/6';
+    ['A','B','C','D'].forEach(function(o){
+      var b=document.getElementById('q7p'+q+o); if(!b) return;
+      b.style.cursor='default';
+      if(o===correct){b.style.backgroundColor='#0d3322';b.style.borderColor='#27ae60';b.style.color='#2ecc71';}
+      else if(o===chosen&&!ok){b.style.backgroundColor='#3a1010';b.style.borderColor='#c0392b';b.style.color='#e74c3c';}
+    });
+    var fb=document.getElementById('q7fb'+q),fbt=document.getElementById('q7fb'+q+'t');
+    fb.style.display='block'; fb.style.borderLeftColor=ok?'#27ae60':'#c0392b';
+    fbt.innerHTML='<span style="color:'+(ok?'#7ecfa0':'#e08080')+'">'+d.msgs[ok?'right':(d.msgs.warn||d.msgs.wrong)]+'</span>';
+    document.getElementById('q7progress').style.width=(Object.keys(q7ans).length/6*100)+'%';
+    if(Object.keys(q7ans).length===6){setTimeout(function(){
+      document.getElementById('q7result').style.display='block';
+      document.getElementById('q7score').textContent=q7sc+' / 6';
+      var p=(q7sc/6)*100;
+      document.getElementById('q7msg').textContent=p===100?'🏆 ¡Perfecto! Conoces todos los protocolos de emergencia.':p>=67?'👍 Buen resultado. Repasa los protocolos donde fallaste.':'📖 Los protocolos de emergencia pueden salvar vidas — repasa la Unidad 7.';
+    },600);}
+  };
+  window.q7reset=function(){
+    q7sc=0;q7er=0;q7ans={};
+    ['q7ctr','q7etr'].forEach(function(id){document.getElementById(id).textContent='0';});
+    document.getElementById('q7ptr').textContent='0/6';
+    document.getElementById('q7progress').style.width='0%';
+    document.getElementById('q7result').style.display='none';
+    for(var q=1;q<=6;q++){
+      var fb=document.getElementById('q7fb'+q);if(fb)fb.style.display='none';
+      ['A','B','C','D'].forEach(function(o){
+        var b=document.getElementById('q7p'+q+o);
+        if(!b)return;
+        b.style.backgroundColor='#1a2e42';b.style.borderColor='#2c4260';b.style.color='#c8d6e5';b.style.cursor='pointer';
+      });
+    }
+  };
+})();
+</script>
